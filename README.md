@@ -1,4 +1,4 @@
-# 📈 Stock Analysis Tool (Python)
+# Stock Analysis Tool (Python)
 
 ## Overview
 
