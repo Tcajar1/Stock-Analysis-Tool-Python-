@@ -86,7 +86,7 @@ Profit Margin: 0.22
 ✔ Good profitability  
 
 --- Final Recommendation ---
-📈 BUY (Strong fundamentals)
+BUY (Strong fundamentals)
 ```
 
 ---
@@ -94,16 +94,6 @@ Profit Margin: 0.22
 ## Project Purpose
 
 This project is intended to demonstrate how financial data can be transformed into actionable insights using Python. It is especially useful for students and beginners in finance who want to better understand how fundamental analysis works in practice.
-
----
-
-## Future Improvements
-
-* Add graphical user interface (GUI)
-* Implement real-time alerts (email or SMS notifications)
-* Include more advanced financial ratios
-* Integrate machine learning for predictive analysis
-* Build portfolio tracking features
 
 ---
 
